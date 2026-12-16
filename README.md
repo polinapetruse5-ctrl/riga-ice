@@ -1,11 +1,31 @@
-# RĪGAS LEDUS KLUBS
+# RIGA ICE ACADEMY
 
-Demonstrācijas vietne latviešu valodā par konceptuālu daiļslidošanas klubu.
+Official website of RIGA ICE ACADEMY — a figure skating academy in Riga, Latvia.
 
-- `index.html` — saturs un struktūra
-- `styles.css` — dizains un responsīvais izkārtojums
-- `app.js` — mobilā navigācija un gada datums
+## About
 
-Atveriet `index.html` pārlūkā vai augšupielādējiet visus failus GitHub repozitorija saknes mapē. Vercel izvēlieties Framework Preset `Other`, Root Directory `./`, Build Command atstājiet tukšu un publicējiet.
+RIGA ICE ACADEMY provides figure skating training for children and young athletes, from beginners to advanced and professional levels.
 
-**Svarīgi:** kluba nosaukums, treneru profili, notikumi un kontaktinformācija ir ilustratīvi. Šis ir portfolio/demo projekts, nevis reāls klubs vai rezervāciju sistēma. Nomainiet `info@example.com` un demonstrācijas datus pirms publiskas prezentācijas.
+Founded by coach Poļina Petruše, with 9 years of coaching experience.
+
+## Website
+
+The website is available in two languages:
+- Latvian (default)
+- English
+
+## Project structure
+
+- `index.html` — website content and structure
+- `styles.css` — visual design and responsive layout
+- `app.js` — language switching and interactive elements
+
+## Contact
+
+- Email: rigaice@gmail.com
+- Phone: +371 23478091
+- Location: Volvo Sporta Centrs, Jūrmalas gatve 78D, Riga, Latvia
+
+## Deployment
+
+The website is deployed with Vercel and connected to this GitHub repository.
