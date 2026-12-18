@@ -128,12 +128,12 @@ img {
   inset: 0;
   background: linear-gradient(
     90deg,
-    rgba(8, 15, 25, .88) 0%,
-    rgba(8, 15, 25, .48) 48%,
-    rgba(8, 15, 25, .08) 100%
+    rgba(8, 15, 25, .48) 0%,
+    rgba(8, 15, 25, .12) 48%,
+    rgba(8, 15, 25, .02) 100%
   );
 }
-
+ 
 .hero-content {
   position: relative;
   z-index: 1;
