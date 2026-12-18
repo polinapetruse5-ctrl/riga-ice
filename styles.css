@@ -111,7 +111,7 @@ img {
   display: flex;
   align-items: flex-end;
   overflow: hidden;
-  background: #182535;
+  background: transparent;
 }
 
 .hero-image {
